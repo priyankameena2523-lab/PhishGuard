@@ -120,15 +120,24 @@ These tests were carried out locally using sample data. They do not establish th
 
 Save your own current screenshots in the `screenshots/` folder, then update the filenames below if needed.
 
-```markdown
-![PhishGuard dashboard](screenshots/dashboard.png)
 
-![Analysis results](screenshots/analysis-results.png)
+## Project Screenshots
 
-![Investigation history](screenshots/investigation-history.png)
+### 1. Main Dashboard
+![PhishGuard Dashboard](screenshots/dashboard.png.webp)
 
-![Investigation report](screenshots/report.png)
-```
+### 2. Email Analysis and Risk Assessment
+![Email Analysis Results](screenshots/analysis-results1.png.webp)
+
+### 3. Security Evidence and Threat Intelligence
+![Security Evidence](screenshots/analysis-results2.png.webp)
+
+### 4. Investigation History
+![Investigation History](screenshots/investigation-history.webp)
+
+### 5. Downloadable Investigation Report
+![Investigation Report](screenshots/report.webp)
+
 
 ## What I learned
 
