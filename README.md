@@ -123,20 +123,22 @@ Save your own current screenshots in the `screenshots/` folder, then update the 
 
 ## Project Screenshots
 
+## Project Screenshots
+
 ### 1. Main Dashboard
-![PhishGuard Dashboard](screenshots/dashboard.png.webp)
+![PhishGuard Dashboard](screenshots/dashboard.png.png)
 
 ### 2. Email Analysis and Risk Assessment
-![Email Analysis Results](screenshots/analysis-results1.png.webp)
+![Email Analysis Results](screenshots/analysis-results1.png.png)
 
 ### 3. Security Evidence and Threat Intelligence
-![Security Evidence](screenshots/analysis-results2.png.webp)
+![Security Evidence](screenshots/analysis-results2.png.png)
 
 ### 4. Investigation History
-![Investigation History](screenshots/investigation-history.webp)
+![Investigation History](screenshots/investigation-history.png)
 
 ### 5. Downloadable Investigation Report
-![Investigation Report](screenshots/report.webp)
+![Investigation Report](screenshots/report.png)
 
 
 ## What I learned
